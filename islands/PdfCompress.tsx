@@ -233,7 +233,7 @@ export default function PdfCompress({ lang = "de" }: Props) {
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }

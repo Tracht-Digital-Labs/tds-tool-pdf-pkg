@@ -223,7 +223,7 @@ export default function ImagesToPdf({ lang = "de" }: Props) {
         paste
         onFiles={setFiles}
       >
-        {files.length > 0 && <span className="block text-xs opacity-60">{t.chosen(files.length)}</span>}
+        {files.length > 0 && <span className="block text-xs opacity-70">{t.chosen(files.length)}</span>}
       </FileDropZone>
 
       {files.length > 1 && (
@@ -349,7 +349,7 @@ export default function ImagesToPdf({ lang = "de" }: Props) {
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }

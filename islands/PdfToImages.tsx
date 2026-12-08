@@ -221,7 +221,7 @@ export default function PdfToImages({ lang = "de" }: Props) {
             placeholder="1-3,5"
             onChange={(e) => setRange(e.target.value)}
           />
-          <span className="mt-1 block text-xs opacity-60">{t.pagesHint}</span>
+          <span className="mt-1 block text-xs opacity-70">{t.pagesHint}</span>
         </label>
 
         <label className="block text-sm">
@@ -311,7 +311,7 @@ export default function PdfToImages({ lang = "de" }: Props) {
         </div>
       )}
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }
