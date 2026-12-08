@@ -317,6 +317,10 @@ export default function PdfWatermark({ lang = "de" }: Props) {
       <button type="button" className="btn btn-primary" onClick={run} disabled={busy}>
         {busy ? t.working : t.run}
       </button>
+      {/* The button text changes while it is disabled, which a screen reader does not announce; this line does (WCAG 4.1.3). */}
+      <p className="sr-only" role="status">
+        {busy ? t.working : ""}
+      </p>
 
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>
